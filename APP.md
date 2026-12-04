@@ -13,7 +13,7 @@ Generic rules live in [AGENTS.md](./AGENTS.md). This file holds only what is tru
 | `app.json` folder | `./app` |
 | Test app | `./test` (IDs 50750-50799, depends on Microsoft Application Test Library) |
 | Demo data app | `./demo` (IDs 61100-61199) |
-| Object ID range | `73033900-73033959` |
+| Object ID range | `73031455-73031474` |
 | Affix | `GSO ` (objects named `GSO IR ...`) |
 | Target | Cloud (BC online, application 29.0 or later) |
 | Debug sandbox | `GMSOFT_AP` (`.vscode/launch.json` in each project) |
@@ -36,29 +36,29 @@ Each object type has its own numbering, so every type starts at 73033900. Next f
 
 | Type | ID | Object |
 |---|---|---|
-| table | 73033900 | GSO IR Setup |
-| table | 73033901 | GSO IR Analysis Run |
-| table | 73033902 | GSO IR Finding |
-| enum | 73033900 | GSO IR Rule (R1-R8; V1-V7 to follow) |
-| enum | 73033901 | GSO IR Severity |
-| enum | 73033902 | GSO IR Finding Status |
-| enum | 73033903 | GSO IR Run Status |
-| query | 73033900-73033903 | GSO IR ILE Totals / ILE Tracking Totals / ILE Open Entries / ILE Daily |
-| query | 73033904-73033908 | GSO IR Whse Totals / Whse Tracking Totals / Whse Bin Totals / Whse UoM Totals / Whse Daily |
-| codeunit | 73033900 | GSO IR Install |
-| codeunit | 73033901 | GSO IR Upgrade |
-| codeunit | 73033902 | GSO IR Telemetry |
-| codeunit | 73033903 | GSO IR Finding Mgt |
-| codeunit | 73033904 | GSO IR Ledger Rules (R1, R2, R7) |
-| codeunit | 73033905 | GSO IR Bin Rules (R3, R4, R5, R6, R8) |
-| codeunit | 73033906 | GSO IR Analysis Engine |
-| codeunit | 73033907 | GSO IR Analysis Mgt |
-| page | 73033900 | GSO IR Setup |
-| page | 73033901 | GSO IR Analysis Runs |
-| page | 73033902 | GSO IR Findings |
-| report | 73033900 | GSO IR Run Analysis |
-| permissionset | 73033900 | GSO IR Read |
-| permissionset | 73033901 | GSO IR Prepare |
+| table | 73031455 | GSO IR Setup |
+| table | 73031456 | GSO IR Analysis Run |
+| table | 73031457 | GSO IR Finding |
+| enum | 73031455 | GSO IR Rule (R1-R8; V1-V7 to follow) |
+| enum | 73031456 | GSO IR Severity |
+| enum | 73031457 | GSO IR Finding Status |
+| enum | 73031458 | GSO IR Run Status |
+| query | 73031455-73031458 | GSO IR ILE Totals / ILE Tracking Totals / ILE Open Entries / ILE Daily |
+| query | 73031459-73031463 | GSO IR Whse Totals / Whse Tracking Totals / Whse Bin Totals / Whse UoM Totals / Whse Daily |
+| codeunit | 73031455 | GSO IR Install |
+| codeunit | 73031456 | GSO IR Upgrade |
+| codeunit | 73031457 | GSO IR Telemetry |
+| codeunit | 73031458 | GSO IR Finding Mgt |
+| codeunit | 73031459 | GSO IR Ledger Rules (R1, R2, R7) |
+| codeunit | 73031460 | GSO IR Bin Rules (R3, R4, R5, R6, R8) |
+| codeunit | 73031461 | GSO IR Analysis Engine |
+| codeunit | 73031462 | GSO IR Analysis Mgt |
+| page | 73031455 | GSO IR Setup |
+| page | 73031456 | GSO IR Analysis Runs |
+| page | 73031457 | GSO IR Findings |
+| report | 73031455 | GSO IR Run Analysis |
+| permissionset | 73031455 | GSO IR Read |
+| permissionset | 73031456 | GSO IR Prepare |
 | test codeunit | 50750 | GSO IR Analysis Tests |
 | test codeunit | 50751 | GSO IR Test Helper |
 | test codeunit | 50799 | GSO IR Test Runner |
