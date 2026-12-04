@@ -1,0 +1,9 @@
+{
+    "idRanges": [
+        {
+            "from": 73031455,
+            "to": 73031474,
+            "description": "Inventory Health Check (moved into the GMSOFT Microsoft range, 4 Dec 2026)"
+        }
+    ]
+}

@@ -7,7 +7,7 @@
   "description": "Test app (not for AppSource) containing automated regression tests for Inventory Health Check.",
   "dependencies": [
     {
-      "id": "22b44ef7-69c0-4a5a-9dc7-7d5ddc45cc2a",
+      "id": "849ee150-f134-4c08-a149-3ad458802a61",
       "name": "Inventory Health Check",
       "publisher": "GMSOFT Limited",
       "version": "1.29.1.0"

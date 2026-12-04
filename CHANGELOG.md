@@ -2,11 +2,16 @@
 
 ## 1.29.1.0 (in development)
 
+
+New app ID (4 Dec 2026): Inventory Health Check 849ee150-f134-4c08-a149-3ad458802a61 (was 22b44ef7-69c0-4a5a-9dc7-7d5ddc45cc2a). Released versions cannot be upgraded to the object IDs of the move into the GMSOFT Microsoft range, so the app is a new app; AppSourceCop has no baseline until it is released.
+Object IDs (4 Dec 2026): every object, table-extension field and enum-extension value moved from 73033900-73033959, 73031485-73031504 into 73031455-73031474, a block in a Microsoft-assigned GMSOFT range (the old range belongs to other partners). Old-to-new list: app/OBJECT-IDS.md. Earlier entries give the IDs as they were then.
+
 - Quantity checks R1-R8 for locations with Bin Mandatory: item ledger vs. warehouse totals including the adjustment bin (R1), per lot/serial/package (R2), pending adjustment bin with age (R3), negative bin content (R4), unit of measure problems (R5), quantity in missing, blocked or blank bins (R6), open item ledger entries and the Microsoft known item application issue (R7), warehouse physical inventory while adjustments are pending (R8).
 - First date of each item ledger vs. warehouse difference, found by walking the entries back day by day.
 - Analysis run log, findings list with probable cause, Microsoft advice and drill-down to item ledger entries, warehouse entries and bin contents.
 - Setup page, permission sets GSO IR Read and GSO IR Prepare.
 - All totals come from Query objects with SUM; the app is read-only on every ledger table and never posts.
+- Demo data app: codeunit GSO IR Demo Data creates locations IHC-DIRECT and IHC-BINS with demo items IHC-1001..IHC-2005 so that rules R1-R9 each report a finding. It runs on install in evaluation companies only; elsewhere use Create Demo Data on the setup page.
 
 Fixes from the code review of 23-10-2026:
 
