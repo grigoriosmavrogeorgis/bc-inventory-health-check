@@ -7,7 +7,7 @@ Generic rules live in [AGENTS.md](./AGENTS.md). This file holds only what is tru
 | | |
 |---|---|
 | App name | **Inventory Health Check** |
-| App ID | 22b44ef7-69c0-4a5a-9dc7-7d5ddc45cc2a |
+| App ID | 849ee150-f134-4c08-a149-3ad458802a61 |
 | Version | 1.29.1.0 (Major.BC.Release.Fix) |
 | Publisher | GMSOFT Limited |
 | `app.json` folder | `./app` |

@@ -1,6 +1,6 @@
 # Object IDs - moved on 4 Dec 2026
 
-All objects, table-extension fields and enum-extension values of **Inventory Health Check** moved from `73033900-73033959, 73031485-73031504` into **`73031455-73031474`**, a block in a Microsoft-assigned GMSOFT range (registry: `00-Portfolio/GMSOFT_Object_ID_Ranges.xlsx`, plan: `00-Portfolio/GMSOFT_Renumber_Plan_2026-12-04.xlsx`). The old range lies in 73032000-73034059, which Microsoft assigned to other partners. The app ID and version did not change in this step; a released version cannot be upgraded to these IDs.
+All objects, table-extension fields and enum-extension values of **Inventory Health Check** moved from `73033900-73033959, 73031485-73031504` into **`73031455-73031474`**, a block in a Microsoft-assigned GMSOFT range (registry: `00-Portfolio/GMSOFT_Object_ID_Ranges.xlsx`, plan: `00-Portfolio/GMSOFT_Renumber_Plan_2026-12-04.xlsx`). The old range lies in 73032000-73034059, which Microsoft assigned to other partners. Because released versions cannot be upgraded to these IDs, the app has a NEW app ID `849ee150-f134-4c08-a149-3ad458802a61` (was `22b44ef7-69c0-4a5a-9dc7-7d5ddc45cc2a`); it does not upgrade the old app, so existing customers install it as a new app. AppSourceCop has no baseline until it is released.
 
 | Kind | Type / base table | Name | Object | Old ID | New ID |
 |---|---|---|---|---|---|
