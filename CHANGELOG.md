@@ -2,6 +2,8 @@
 
 ## 1.29.1.0 (in development)
 
+Object IDs (4 Dec 2026): every object, table-extension field and enum-extension value moved from 73033900-73033959, 73031485-73031504 into 73031455-73031474, a block in a Microsoft-assigned GMSOFT range (the old range belongs to other partners). Old-to-new list: app/OBJECT-IDS.md. Earlier entries give the IDs as they were then.
+
 - Quantity checks R1-R8 for locations with Bin Mandatory: item ledger vs. warehouse totals including the adjustment bin (R1), per lot/serial/package (R2), pending adjustment bin with age (R3), negative bin content (R4), unit of measure problems (R5), quantity in missing, blocked or blank bins (R6), open item ledger entries and the Microsoft known item application issue (R7), warehouse physical inventory while adjustments are pending (R8).
 - First date of each item ledger vs. warehouse difference, found by walking the entries back day by day.
 - Analysis run log, findings list with probable cause, Microsoft advice and drill-down to item ledger entries, warehouse entries and bin contents.

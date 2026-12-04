@@ -6,7 +6,7 @@ Open `InventoryHealthCheck.code-workspace` in VS Code. It contains three AL proj
 
 | Folder | Project | Object IDs |
 |---|---|---|
-| `app` | Inventory Health Check (AppSource) | 73033900-73033959 |
+| `app` | Inventory Health Check (AppSource) | 73031455-73031474 |
 | `test` | Inventory Health Check Tests (never submitted) | 50750-50799 |
 | `demo` | Inventory Health Check Demo Data (sandbox only) | 61100-61199 |
 

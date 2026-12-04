@@ -15,8 +15,8 @@
     "application": "29.0.0.0",
     "idRanges": [
         {
-            "from": 73033900,
-            "to": 73033959
+            "from": 73031455,
+            "to": 73031474
         }
     ],
     "contextSensitiveHelpUrl": "https://gmsoftdynamics.com/apps/free/inventory-health-check/docs/",
