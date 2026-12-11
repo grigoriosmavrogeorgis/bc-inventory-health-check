@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-enum 73031455 "GSO IR Rule"
+enum 73569801 "GSO IR Rule"
 {
     Caption = 'Health Check Rule';
     Extensible = false;

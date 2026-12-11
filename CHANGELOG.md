@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0.0 (in development)
+
+New app ID (11 Dec 2026): Inventory Health Check 42779fdc-92b9-4834-a9e4-1568ca08bb7a (was 849ee150-f134-4c08-a149-3ad458802a61, never released), submitted to AppSource as a new app. Every object moved from 73031455-73031474 into 73569801-73569825 (uses 73569801-73569809). Test and demo apps are 2.0.0.0 too. Old-to-new list: app/OBJECT-IDS.md.
+
 ## 1.29.1.0 (in development)
 
 

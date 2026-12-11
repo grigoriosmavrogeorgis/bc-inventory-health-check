@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using Microsoft.Warehouse.Ledger;
 
-query 73031463 "GSO IR Whse Daily"
+query 73569809 "GSO IR Whse Daily"
 {
     Caption = 'Warehouse Quantity per Day';
     QueryType = Normal;

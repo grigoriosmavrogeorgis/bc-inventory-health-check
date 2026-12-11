@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-enum 73031456 "GSO IR Severity"
+enum 73569802 "GSO IR Severity"
 {
     Caption = 'Severity';
     Extensible = false;

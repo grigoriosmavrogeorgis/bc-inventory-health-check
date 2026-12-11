@@ -3,7 +3,7 @@ namespace GMSOFT.InventoryHealthCheck;
 using Microsoft.Inventory.Item;
 using Microsoft.Inventory.Location;
 
-table 73031457 "GSO IR Finding"
+table 73569803 "GSO IR Finding"
 {
     Caption = 'Inventory Health Check Finding';
     DataClassification = CustomerContent;

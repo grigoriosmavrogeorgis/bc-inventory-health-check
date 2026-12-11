@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-page 73031457 "GSO IR Findings"
+page 73569803 "GSO IR Findings"
 {
     Caption = 'Inventory Health Check Findings';
     PageType = List;

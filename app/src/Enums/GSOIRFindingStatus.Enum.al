@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-enum 73031457 "GSO IR Finding Status"
+enum 73569803 "GSO IR Finding Status"
 {
     Caption = 'Finding Status';
     Extensible = false;
