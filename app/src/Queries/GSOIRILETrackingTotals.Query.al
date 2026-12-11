@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using Microsoft.Inventory.Ledger;
 
-query 73031456 "GSO IR ILE Tracking Totals"
+query 73569802 "GSO IR ILE Tracking Totals"
 {
     Caption = 'Item Ledger Totals by Item Tracking';
     QueryType = Normal;

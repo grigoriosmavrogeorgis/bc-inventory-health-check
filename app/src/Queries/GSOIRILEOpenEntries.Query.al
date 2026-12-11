@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using Microsoft.Inventory.Ledger;
 
-query 73031457 "GSO IR ILE Open Entries"
+query 73569803 "GSO IR ILE Open Entries"
 {
     Caption = 'Open Item Ledger Entries';
     QueryType = Normal;

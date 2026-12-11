@@ -8,7 +8,7 @@ using Microsoft.Warehouse.Journal;
 using Microsoft.Warehouse.Ledger;
 using Microsoft.Warehouse.Structure;
 
-permissionset 73031455 "GSO IR Read"
+permissionset 73569801 "GSO IR Read"
 {
     // Run the analysis and review findings. Ledger tables are read only: this app
     // never inserts, modifies or deletes Item Ledger Entry, Warehouse Entry or Bin Content.

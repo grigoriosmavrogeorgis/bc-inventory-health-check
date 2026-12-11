@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using Microsoft.Inventory.Ledger;
 
-query 73031458 "GSO IR ILE Daily"
+query 73569804 "GSO IR ILE Daily"
 {
     Caption = 'Item Ledger Quantity per Day';
     QueryType = Normal;

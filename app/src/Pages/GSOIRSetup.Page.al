@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-page 73031455 "GSO IR Setup"
+page 73569801 "GSO IR Setup"
 {
     Caption = 'Inventory Health Check Setup';
     PageType = Card;

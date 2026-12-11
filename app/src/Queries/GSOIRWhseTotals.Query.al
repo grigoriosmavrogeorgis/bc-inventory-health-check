@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using Microsoft.Warehouse.Ledger;
 
-query 73031459 "GSO IR Whse Totals"
+query 73569805 "GSO IR Whse Totals"
 {
     Caption = 'Warehouse Totals';
     QueryType = Normal;

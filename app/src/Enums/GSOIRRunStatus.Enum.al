@@ -1,6 +1,6 @@
 namespace GMSOFT.InventoryHealthCheck;
 
-enum 73031458 "GSO IR Run Status"
+enum 73569804 "GSO IR Run Status"
 {
     Caption = 'Analysis Run Status';
     Extensible = false;

@@ -2,7 +2,7 @@ namespace GMSOFT.InventoryHealthCheck;
 
 using System.Upgrade;
 
-codeunit 73031455 "GSO IR Install"
+codeunit 73569801 "GSO IR Install"
 {
     Subtype = Install;
     Access = Internal;

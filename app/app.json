@@ -1,7 +1,7 @@
 {
-    "id": "849ee150-f134-4c08-a149-3ad458802a61",
+    "id": "42779fdc-92b9-4834-a9e4-1568ca08bb7a",
     "name": "Inventory Health Check",
-    "version": "1.29.1.0",
+    "version": "2.0.0.0",
     "brief": "Free check that finds where Item Ledger, Warehouse Entries and Bin Content do not agree - without changing any ledger entry.",
     "description": "Inventory Health Check is the free diagnosis from GMSOFT. It compares Item Ledger Entries, Warehouse Entries and Bin Content per item, variant, location, bin and lot, explains each difference with its probable cause and the Microsoft best practice to fix it, and shows the entries behind it. The app only reads; it never posts and never changes ledger entries.",
     "privacyStatement": "https://gmsoftdynamics.com/privacy-statement-uk/",
@@ -15,8 +15,8 @@
     "application": "29.0.0.0",
     "idRanges": [
         {
-            "from": 73031455,
-            "to": 73031474
+            "from": 73569801,
+            "to": 73569825
         }
     ],
     "contextSensitiveHelpUrl": "https://gmsoftdynamics.com/apps/free/inventory-health-check/docs/",
