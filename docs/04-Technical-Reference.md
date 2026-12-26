@@ -24,7 +24,7 @@ For developers and partners. It describes the app as built from the `main` branc
 | Object IDs | 73569801-73569825 (uses 73569801-73569809) |
 | Affix | `GSO ` (mandatory affix in `AppSourceCop.json`; objects are named `GSO IR ...`) |
 | Features | `NoImplicitWith`, `TranslationFile` |
-| Locales | en-US (source), en-GB, de-DE, fr-FR, es-ES, it-IT, el-GR |
+| Locales | en-US (source), en-GB, de-DE, fr-FR, es-ES, it-IT, el-GR, nl-NL |
 | Dependencies | None |
 | Resource exposure | Debugging, source download and source in symbols not allowed |
 | Internals visible to | Inventory Health Check Tests (`dc908fa6-3911-4360-bdbc-0b75b80aab01`) |
