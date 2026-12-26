@@ -21,13 +21,13 @@ Generic rules live in [AGENTS.md](./AGENTS.md). This file holds only what is tru
 
 ## Purpose
 
-Diagnose differences between Item Ledger Entries, Warehouse Entries and Bin Content (quantity, rules R1-R8) and between Value Entries and the General Ledger (value, rules V1-V7), explain the cause and prepare standard journals. Specification: `..\docs\04-Technical-Design.md`, `..\docs\06-GL-Reconciliation.md`.
+Find quantity differences between Item Ledger Entries, Warehouse Entries and Bin Content (rules R1-R9) and explain the cause and the recommended fix. The app does not check the General Ledger and does not create journals.
 
 ## Hard rules for this app
 
-- Read-only on Item Ledger Entry (32), Warehouse Entry (7312), Bin Content (7302), Value Entry (5802), G/L Entry (17), G/L - Item Ledger Relation (5823).
+- Read-only on Item Ledger Entry (32), Warehouse Entry (7312) and Bin Content (7302).
 - No Insert/Modify/Delete on those tables, no `Permissions` property giving write access to them.
-- Never call posting or register codeunits (Item Jnl.-Post, Whse. Jnl.-Register, Post Inventory Cost to G/L, Adjust Cost). Only fill journal lines; the user posts.
+- Never call posting or register codeunits (Item Jnl.-Post, Whse. Jnl.-Register, Post Inventory Cost to G/L, Adjust Cost) and never create journal lines. The user makes every correction.
 - Aggregations with Query objects (SUM), never CALCFIELDS in loops over entries.
 
 ## Object IDs in use
@@ -39,7 +39,7 @@ Each object type has its own numbering, so every type starts at 73033900. Next f
 | table | 73569801 | GSO IR Setup |
 | table | 73569802 | GSO IR Analysis Run |
 | table | 73569803 | GSO IR Finding |
-| enum | 73569801 | GSO IR Rule (R1-R8; V1-V7 to follow) |
+| enum | 73569801 | GSO IR Rule (R1-R9) |
 | enum | 73569802 | GSO IR Severity |
 | enum | 73569803 | GSO IR Finding Status |
 | enum | 73569804 | GSO IR Run Status |
