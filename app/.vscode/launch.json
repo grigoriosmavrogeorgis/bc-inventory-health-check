@@ -2,13 +2,13 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Production",
+            "name": "GMSOFT_DEMO",
             "request": "launch",
             "type": "al",
             "environmentType": "Sandbox",
             "server": "https://businesscentral.dynamics.com",
             "tenant": "8dc159af-c30f-4c08-8094-50f1954ce0bc",
-            "environmentName": "GMSOFT_29",
+            "environmentName": "GMSOFT_DEMO",
             "schemaUpdateMode": "Synchronize",
             "breakOnError": true,
             "launchBrowser": true,
