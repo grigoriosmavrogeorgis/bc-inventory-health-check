@@ -89,4 +89,4 @@ The app has no reset action. The demo data adds ledger entries, which Business C
 - Use a company without other warehouse data when you can: the counts in section 2.3 then match.
 - To show the tolerance, set **Tolerance (Base)** to 10 and run again: findings with a difference of 10 or less, such as the R1 finding for `IHC-1003`, disappear. Set it back to 0 afterwards.
 - To show the pending adjustment age, set **Max. Pending Adjustment Age (Days)** to 10 and run again: the R3 finding becomes Info.
-- Switch the display language to German, French, Spanish, Italian or Greek to show the translated captions.
+- Switch the display language to German, French, Spanish, Italian, Greek or Dutch to show the translated captions.

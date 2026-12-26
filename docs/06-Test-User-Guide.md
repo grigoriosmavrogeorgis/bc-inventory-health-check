@@ -138,7 +138,7 @@ Use a sandbox with the Demo Data app (Demo User Guide, section 2) and a user wit
 
 | ID | Case | Expected result | Result |
 |---|---|---|---|
-| G1 | Switch to German, French, Spanish, Italian, Greek | Captions, Probable Cause and Advice translated | |
+| G1 | Switch to German, French, Spanish, Italian, Greek, Dutch | Captions, Probable Cause and Advice translated | |
 
 ## B8. Exit criteria
 

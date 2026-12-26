@@ -14,7 +14,7 @@ date: "2026-12-14"
 | Price | Free |
 | Platform | Microsoft Dynamics 365 Business Central online, version 29.0 (2026 release wave 2) or later |
 | Dependencies | None |
-| Languages | English (US source, UK), German, French, Spanish, Italian, Greek |
+| Languages | English (US source, UK), German, French, Spanish, Italian, Greek, Dutch |
 
 Inventory Health Check is a free diagnosis for warehouse stock. It compares the three places where Business Central keeps stock quantities: the item ledger entries, the warehouse entries and the bin contents. It shows where they do not agree, the probable cause, what Microsoft best practice recommends, and the entries behind each difference.
 
