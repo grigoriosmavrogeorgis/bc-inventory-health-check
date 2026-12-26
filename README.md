@@ -1,6 +1,6 @@
 # Inventory Health Check
 
-Business Central app by GMSOFT Limited. Finds why Item Ledger Entries, Warehouse Entries, Bin Content and the General Ledger do not agree, explains each difference and prepares standard journals for the user to review and post. The app never posts and never changes ledger entries.
+Business Central app by GMSOFT Limited. Free app that finds where Item Ledger Entries, Warehouse Entries and Bin Content do not agree, and explains each difference with its probable cause and the recommended fix. The app only reads: it never posts, never creates journals and never changes ledger entries.
 
 Open `InventoryHealthCheck.code-workspace` in VS Code. It contains three AL projects:
 
@@ -10,7 +10,7 @@ Open `InventoryHealthCheck.code-workspace` in VS Code. It contains three AL proj
 | `test` | Inventory Health Check Tests (never submitted) | 50750-50799 |
 | `demo` | Inventory Health Check Demo Data (sandbox only) | 61100-61199 |
 
-User guide: `docs` (public). Specification, market notes and pricing are in `..\docs` (not in this repository).
+User guide: `docs` (public). The specification is not in this repository.
 
 ## Licence
 
